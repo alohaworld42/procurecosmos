@@ -1,0 +1,19 @@
+{
+  "name": "ProcureCosmos",
+  "short_name": "Cosmos",
+  "description": "DIY-Kosmetik und Drogerie: Rezepte, Zutaten, Bezugsquellen.",
+  "start_url": "/de",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#0f766e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

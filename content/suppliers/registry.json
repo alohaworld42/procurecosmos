@@ -1,0 +1,44 @@
+{
+  "dragonspice": {
+    "name": "Dragonspice Naturwaren",
+    "homepage": "https://www.dragonspice.de",
+    "country": "DE",
+    "notes": {
+      "de": "Versand DE/AT/EU. Großes Sortiment für DIY-Kosmetik.",
+      "en": "Ships to DE/AT/EU. Large DIY-cosmetics selection."
+    },
+    "affiliate": false
+  },
+  "behawe": {
+    "name": "Behawe",
+    "homepage": "https://www.behawe.com",
+    "country": "DE",
+    "notes": {
+      "de": "Rohstoffhandel inkl. Konservierer und Aktivstoffe.",
+      "en": "Raw-material shop incl. preservatives and actives."
+    },
+    "affiliate": false
+  },
+  "alchemilla": {
+    "name": "Alchemilla",
+    "homepage": "https://www.alchemilla.li",
+    "country": "CH",
+    "notes": {
+      "de": "Aus Liechtenstein, versendet in DACH und EU.",
+      "en": "Liechtenstein-based, ships across DACH and the EU."
+    },
+    "affiliate": false
+  },
+  "apothekede": {
+    "name": "apotheke.de",
+    "homepage": "https://www.apotheke.de",
+    "country": "DE",
+    "affiliate": false
+  },
+  "dm": {
+    "name": "dm-drogerie markt",
+    "homepage": "https://www.dm.de",
+    "country": "DE",
+    "affiliate": false
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "hyaluron-nasenspray",
+  "version": 1,
+  "title": {
+    "de": "Hyaluron-Nasenspray",
+    "en": "Hyaluronic acid nasal spray"
+  },
+  "summary": {
+    "de": "Befeuchtendes Nasenspray mit 0,1 % hochmolekularer Hyaluronsäure in isotonischer Kochsalzlösung. Befeuchtet trockene Nasenschleimhäute z. B. bei Heizungsluft oder nach Erkältung.",
+    "en": "Moisturising nasal spray with 0.1 % high-MW hyaluronic acid in isotonic saline. Hydrates dry nasal mucosa, e.g. with heated indoor air or after a cold."
+  },
+  "category": "nasalcare",
+  "difficulty": "advanced",
+  "prepTimeMinutes": 90,
+  "yield": { "amount": 20, "unit": "ml" },
+  "shelfLifeDays": 14,
+  "storage": {
+    "de": "Im Kühlschrank bei 2–8 °C lagern, innerhalb von 14 Tagen aufbrauchen. Datum der Herstellung auf das Fläschchen schreiben.",
+    "en": "Store refrigerated at 2–8 °C and use within 14 days. Label the bottle with the preparation date."
+  },
+  "equipment": [
+    {
+      "de": "20 ml sterile Sprühflasche (Apotheke oder DIY-Shop)",
+      "en": "20 ml sterile spray bottle (pharmacy or DIY shop)"
+    },
+    {
+      "de": "Becherglas oder hitzefestes Glas, vorab ausgekocht",
+      "en": "Beaker or heat-resistant glass, pre-boiled"
+    },
+    {
+      "de": "Feinwaage (0,01 g) und ml-Messzylinder",
+      "en": "Precision scale (0.01 g) and graduated cylinder"
+    },
+    {
+      "de": "pH-Streifen oder pH-Meter",
+      "en": "pH strips or pH meter"
+    },
+    {
+      "de": "Einweghandschuhe, sauberer Glasrührstab",
+      "en": "Disposable gloves, clean glass stirrer"
+    }
+  ],
+  "ingredients": [
+    {
+      "ingredientSlug": "kochsalz-isoton-09",
+      "amount": 0.18,
+      "unit": "g",
+      "note": {
+        "de": "Ergibt zusammen mit 20 ml Wasser eine 0,9 %-ige isotonische Lösung.",
+        "en": "Combined with 20 ml water gives a 0.9 % isotonic solution."
+      }
+    },
+    {
+      "ingredientSlug": "hyaluronsaeure-pulver-hochmolekular",
+      "amount": 0.02,
+      "unit": "g",
+      "note": {
+        "de": "Entspricht 0,1 % Wirkstoffkonzentration.",
+        "en": "Corresponds to 0.1 % active concentration."
+      }
+    },
+    {
+      "ingredientSlug": "konservierer-euxyl-pe-9010",
+      "amount": 0.2,
+      "unit": "ml",
+      "note": {
+        "de": "1 % bezogen auf 20 ml Lösung — Pflicht bei wässrigem Produkt mit Schleimhautkontakt.",
+        "en": "1 % of the 20 ml batch — mandatory for any aqueous mucosal product."
+      }
+    }
+  ],
+  "steps": [
+    {
+      "de": "Sprühflasche, Aufsatz, Becherglas und Rührstab 10 Minuten in kochendem Wasser sterilisieren und auf einem sauberen Tuch abkühlen lassen.",
+      "en": "Sterilise the spray bottle, cap, beaker and stirrer in boiling water for 10 minutes, then air-dry on a clean cloth."
+    },
+    {
+      "de": "20 ml destilliertes oder frisch abgekochtes Wasser in das sterilisierte Becherglas geben.",
+      "en": "Pour 20 ml of distilled or freshly boiled water into the sterilised beaker."
+    },
+    {
+      "de": "0,18 g NaCl einwiegen und unter Rühren komplett lösen.",
+      "en": "Weigh in 0.18 g NaCl and stir until fully dissolved."
+    },
+    {
+      "de": "0,02 g Hyaluronsäure-Pulver dünn auf die Wasseroberfläche streuen, nicht rühren. 60 Minuten quellen lassen, dann vorsichtig durchrühren bis klar.",
+      "en": "Sprinkle 0.02 g hyaluronic acid powder thinly across the water surface — don't stir. Let swell for 60 minutes, then stir gently until clear."
+    },
+    {
+      "de": "0,2 ml Euxyl PE 9010 zugeben und nochmals klar einrühren.",
+      "en": "Add 0.2 ml Euxyl PE 9010 and stir until uniform."
+    },
+    {
+      "de": "Mit pH-Streifen prüfen: Zielbereich pH 6,0–7,0. Falls nötig mit 1 %-iger Milchsäurelösung oder verdünnter NaOH justieren.",
+      "en": "Check pH with strips: target 6.0–7.0. Adjust if needed with 1 % lactic acid or dilute NaOH."
+    },
+    {
+      "de": "In die sterile Sprühflasche füllen, fest verschließen, beschriften (Inhalt, Datum, Verfallsdatum +14 Tage).",
+      "en": "Fill into the sterile spray bottle, close tightly, label (contents, preparation date, expiry +14 days)."
+    },
+    {
+      "de": "Vor erstem Gebrauch 2–3 Sprühstöße in ein Tuch abgeben, um die Pumpe zu entlüften.",
+      "en": "Before first use, prime the pump with 2–3 sprays into a tissue."
+    }
+  ],
+  "safety": {
+    "level": "critical",
+    "notMedicalAdvice": true,
+    "warnings": [
+      {
+        "de": "Anwendung an der Nasenschleimhaut. Nur mit korrekt konservierter Lösung verwenden — unkonservierte selbst gemachte Lösungen können sich innerhalb von Stunden mit Keimen besiedeln.",
+        "en": "For nasal mucosal use. Only use with properly preserved solution — unpreserved homemade liquids can grow microbes within hours."
+      },
+      {
+        "de": "Bei Nasenbluten, frischen Operationen im Nasenraum, Säuglingen oder bekannten Allergien gegen einen Bestandteil nicht anwenden.",
+        "en": "Do not use with nosebleeds, recent nasal surgery, infants, or known allergy to any ingredient."
+      },
+      {
+        "de": "Beschriftung mit Herstellungs- und Verfallsdatum ist Pflicht. Nach 14 Tagen Rest verwerfen.",
+        "en": "Labelling with preparation and expiry date is mandatory. Discard any remainder after 14 days."
+      }
+    ],
+    "sterility": {
+      "required": true,
+      "note": {
+        "de": "Alle Gerätschaften vor Gebrauch auskochen, Hände gründlich waschen, Einweghandschuhe tragen.",
+        "en": "Boil all equipment, wash hands thoroughly, wear disposable gloves."
+      }
+    },
+    "pH": { "target": 6.5, "tolerance": 0.5 },
+    "allergens": ["phenoxyethanol"],
+    "contraindications": [
+      {
+        "de": "Säuglinge und Kleinkinder unter 2 Jahren — bitte Kinderarzt fragen.",
+        "en": "Infants and children under 2 — consult a paediatrician."
+      },
+      {
+        "de": "Bekannte Phenoxyethanol-Unverträglichkeit.",
+        "en": "Known phenoxyethanol intolerance."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "Olynth / GeloSitin Produktinformation (Referenz Wirkstoff-Konzentration)",
+      "url": "https://www.rote-liste.de"
+    },
+    {
+      "label": "DGKH Empfehlung zur Konservierung wässriger Zubereitungen",
+      "url": "https://www.krankenhaushygiene.de"
+    }
+  ],
+  "updatedAt": "2026-05-20"
+}

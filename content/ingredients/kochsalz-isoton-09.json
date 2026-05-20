@@ -1,0 +1,52 @@
+{
+  "slug": "kochsalz-isoton-09",
+  "version": 1,
+  "name": {
+    "de": "Kochsalz (NaCl, reinst)",
+    "en": "Sodium chloride (NaCl, pharmacopoeial)"
+  },
+  "inci": "Sodium Chloride",
+  "casNumber": "7647-14-5",
+  "description": {
+    "de": "Hochreines Natriumchlorid in Pharmazie-Qualität. Für isotonische Lösung 9 g auf 1 Liter abgekochtes, abgekühltes Wasser (0,9 % m/V).",
+    "en": "High-purity sodium chloride, pharmacopoeial grade. For isotonic solution: 9 g per litre of boiled, cooled water (0.9 % w/v)."
+  },
+  "hazards": [
+    {
+      "de": "Nur Pharma-/Lebensmittelqualität verwenden, kein Streusalz.",
+      "en": "Use only pharma- or food-grade — never road salt."
+    }
+  ],
+  "localAvailability": {
+    "pharmacy": "likely",
+    "drugstore": "likely",
+    "healthFood": "sometimes",
+    "note": {
+      "de": "In Apotheken meist als Ph. Eur.-Ware erhältlich.",
+      "en": "Usually stocked in pharmacies as Ph. Eur. grade."
+    }
+  },
+  "suppliers": [
+    {
+      "supplierKey": "apothekede",
+      "productName": "Natriumchlorid Ph. Eur. 500 g",
+      "url": "https://www.apotheke.de/produkt/natriumchlorid-500g",
+      "price": 7.95,
+      "packageSize": { "amount": 500, "unit": "g" },
+      "unitPrice": { "value": 0.016, "unit": "EUR/g" },
+      "lastChecked": "2026-04-02",
+      "shipsTo": ["DE"]
+    },
+    {
+      "supplierKey": "dragonspice",
+      "productName": "Natriumchlorid kosmetische Qualität 250 g",
+      "url": "https://www.dragonspice.de/de/natriumchlorid.html",
+      "price": 4.5,
+      "packageSize": { "amount": 250, "unit": "g" },
+      "unitPrice": { "value": 0.018, "unit": "EUR/g" },
+      "lastChecked": "2026-04-15",
+      "shipsTo": ["DE", "AT", "EU"]
+    }
+  ],
+  "updatedAt": "2026-04-15"
+}

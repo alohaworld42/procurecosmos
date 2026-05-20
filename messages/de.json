@@ -1,0 +1,133 @@
+{
+  "Meta": {
+    "siteName": "ProcureCosmos",
+    "tagline": "DIY-Kosmetik & Drogerie selbst gemacht",
+    "description": "Kuratierte Rezepte für selbstgemachte Kosmetik- und Drogerieprodukte. Mit Zutatenliste, Bezugsquellen und Apotheken-Finder in deiner Nähe."
+  },
+  "Nav": {
+    "home": "Start",
+    "recipes": "Rezepte",
+    "stores": "Lokal finden",
+    "safety": "Sicherheit",
+    "about": "Über"
+  },
+  "Footer": {
+    "disclaimer": "Keine medizinische Beratung. Selbstgemachte Produkte verwendest du auf eigene Verantwortung.",
+    "dataSource": "Kartendaten © OpenStreetMap-Mitwirkende"
+  },
+  "Home": {
+    "heroTitle": "Mach es selbst.",
+    "heroSubtitle": "Hyaluron-Nasenspray, Gesichtscreme, Deo: Produkte aus dem täglichen Bedarf für einen Bruchteil des Preises selbst herstellen.",
+    "ctaRecipes": "Rezepte ansehen",
+    "ctaStores": "Bezugsquellen in der Nähe",
+    "featuredTitle": "Empfohlene Rezepte",
+    "safetyTitle": "Bitte zuerst lesen",
+    "safetyBody": "Manche Rezepte haben Kontakt mit Schleimhäuten, Augen oder offenen Wunden. Lies die Sicherheitshinweise und arbeite hygienisch."
+  },
+  "RecipeList": {
+    "title": "Rezepte",
+    "subtitle": "Kuratierte DIY-Anleitungen mit Zutatenliste und Bezugsquellen.",
+    "filterCategory": "Kategorie",
+    "filterDifficulty": "Schwierigkeit",
+    "all": "Alle",
+    "empty": "Keine Rezepte gefunden."
+  },
+  "Recipe": {
+    "ingredients": "Zutaten",
+    "steps": "Anleitung",
+    "equipment": "Ausrüstung",
+    "storage": "Lagerung",
+    "yield": "Ergibt",
+    "prepTime": "Zubereitung",
+    "minutes": "Min.",
+    "shelfLife": "Haltbarkeit",
+    "days": "Tage",
+    "sources": "Quellen",
+    "openIngredient": "Zutat ansehen",
+    "category": "Kategorie",
+    "difficulty": "Schwierigkeit"
+  },
+  "Difficulty": {
+    "easy": "Einfach",
+    "medium": "Mittel",
+    "advanced": "Fortgeschritten"
+  },
+  "Category": {
+    "skincare": "Hautpflege",
+    "haircare": "Haarpflege",
+    "oralcare": "Mundpflege",
+    "nasalcare": "Nasenpflege",
+    "deodorant": "Deodorant",
+    "other": "Sonstiges"
+  },
+  "Safety": {
+    "level_info": "Hinweis",
+    "level_caution": "Vorsicht",
+    "level_critical": "Kritisch — bitte sorgfältig lesen",
+    "notMedicalAdvice": "Keine medizinische Beratung. Im Zweifel Arzt oder Apotheker fragen.",
+    "sterility": "Sterile Arbeitsweise erforderlich",
+    "ph": "Ziel-pH",
+    "tolerance": "Toleranz",
+    "allergens": "Allergene",
+    "contraindications": "Gegenanzeigen",
+    "warnings": "Warnhinweise"
+  },
+  "Ingredient": {
+    "description": "Beschreibung",
+    "inci": "INCI",
+    "cas": "CAS-Nr.",
+    "typicalUse": "Übliche Einsatzkonzentration",
+    "hazards": "Sicherheitshinweise",
+    "suppliers": "Online-Bezugsquellen",
+    "localAvailability": "Lokale Verfügbarkeit",
+    "usedIn": "Verwendet in",
+    "findLocal": "Lokal finden",
+    "openShop": "Shop öffnen",
+    "lastChecked": "Stand",
+    "unitPrice": "Stückpreis",
+    "package": "Packung",
+    "supplier": "Anbieter",
+    "shipsTo": "Versand nach",
+    "noSuppliers": "Noch keine Online-Bezugsquellen hinterlegt."
+  },
+  "Availability": {
+    "likely": "wahrscheinlich verfügbar",
+    "sometimes": "manchmal verfügbar",
+    "unlikely": "selten verfügbar",
+    "pharmacy": "Apotheke",
+    "drugstore": "Drogerie",
+    "healthFood": "Reformhaus"
+  },
+  "Staleness": {
+    "fresh": "aktuell",
+    "ageing": "ca. {days} Tage alt",
+    "stale": "veraltet ({days} Tage)",
+    "warningOld": "Preisstand älter als 90 Tage — bitte beim Anbieter prüfen."
+  },
+  "Stores": {
+    "title": "Bezugsquellen in der Nähe",
+    "subtitle": "Apotheken, Drogerien und Reformhäuser im Umkreis. Datenquelle: OpenStreetMap.",
+    "askLocation": "Standort freigeben, um Geschäfte in der Nähe zu finden.",
+    "denied": "Standort nicht verfügbar. Du kannst Adresse manuell suchen oder einen Online-Shop wählen.",
+    "loading": "Suche läuft …",
+    "noResults": "Keine Treffer im aktuellen Umkreis.",
+    "radiusLabel": "Umkreis",
+    "filterPharmacy": "Apotheken",
+    "filterDrugstore": "Drogerien",
+    "filterHealthFood": "Reformhäuser",
+    "openInOsm": "In OpenStreetMap öffnen",
+    "distance": "Entfernung",
+    "meters": "m",
+    "kilometers": "km",
+    "error": "Stores konnten nicht geladen werden. Bitte später erneut versuchen.",
+    "focusHint": "Tipp: nicht jede Filiale führt jede Zutat — am besten vorher anrufen."
+  },
+  "About": {
+    "title": "Über ProcureCosmos",
+    "intro": "ProcureCosmos hilft dir, alltägliche Kosmetik- und Drogerieprodukte selbst herzustellen — mit kuratierten Rezepten, Bezugsquellen und einem Karten-Tool für lokale Anbieter.",
+    "dataTitle": "Daten",
+    "dataBody": "Rezepte und Zutaten sind versioniert als JSON im Repository. Karte basiert auf OpenStreetMap.",
+    "contributingTitle": "Mitmachen",
+    "contributingBody": "Pull Requests willkommen. Neue Rezepte benötigen Quellenangabe und Sicherheitshinweise."
+  }
+}

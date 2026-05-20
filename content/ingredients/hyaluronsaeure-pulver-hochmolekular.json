@@ -1,0 +1,63 @@
+{
+  "slug": "hyaluronsaeure-pulver-hochmolekular",
+  "version": 1,
+  "name": {
+    "de": "Hyaluronsäure-Pulver (hochmolekular)",
+    "en": "Hyaluronic acid powder (high molecular weight)"
+  },
+  "inci": "Sodium Hyaluronate",
+  "casNumber": "9067-32-7",
+  "description": {
+    "de": "Natriumsalz der Hyaluronsäure, hochmolekular (typ. > 1 MDa). Bildet einen feuchtigkeitsbindenden Film auf Haut und Schleimhäuten. Quillt langsam, daher mindestens eine Stunde Quellzeit einplanen.",
+    "en": "Sodium salt of hyaluronic acid, high molecular weight (typically > 1 MDa). Forms a moisturizing film on skin and mucosa. Hydrates slowly — allow at least one hour to swell."
+  },
+  "typicalUsePct": { "min": 0.05, "max": 0.5 },
+  "hazards": [
+    {
+      "de": "Pulver staubarm verarbeiten, Einatmen vermeiden.",
+      "en": "Process powder dust-free, avoid inhaling."
+    }
+  ],
+  "localAvailability": {
+    "pharmacy": "sometimes",
+    "drugstore": "unlikely",
+    "healthFood": "unlikely",
+    "note": {
+      "de": "Apotheken können Hyaluronsäure-Rohstoff oft auf Bestellung beziehen, führen sie aber selten vorrätig.",
+      "en": "Pharmacies can often order hyaluronic acid raw material, but rarely stock it."
+    }
+  },
+  "suppliers": [
+    {
+      "supplierKey": "dragonspice",
+      "productName": "Hyaluronsäure hochmolekular, kosmetische Qualität",
+      "url": "https://www.dragonspice.de/de/hyaluronsaeure-hochmolekular.html",
+      "price": 14.9,
+      "packageSize": { "amount": 10, "unit": "g" },
+      "unitPrice": { "value": 1.49, "unit": "EUR/g" },
+      "lastChecked": "2026-04-15",
+      "shipsTo": ["DE", "AT", "EU"]
+    },
+    {
+      "supplierKey": "behawe",
+      "productName": "Natrium-Hyaluronat hochmolekular",
+      "url": "https://www.behawe.com/de/rohstoffe/hyaluronsaeure-hochmolekular",
+      "price": 24.5,
+      "packageSize": { "amount": 25, "unit": "g" },
+      "unitPrice": { "value": 0.98, "unit": "EUR/g" },
+      "lastChecked": "2026-03-22",
+      "shipsTo": ["DE", "AT", "EU"]
+    },
+    {
+      "supplierKey": "alchemilla",
+      "productName": "Hyaluron HMW",
+      "url": "https://www.alchemilla.li/produkt/hyaluron-hmw",
+      "price": 9.8,
+      "packageSize": { "amount": 5, "unit": "g" },
+      "unitPrice": { "value": 1.96, "unit": "EUR/g" },
+      "lastChecked": "2026-01-10",
+      "shipsTo": ["DE", "AT", "CH", "EU"]
+    }
+  ],
+  "updatedAt": "2026-04-15"
+}

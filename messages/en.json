@@ -1,0 +1,133 @@
+{
+  "Meta": {
+    "siteName": "ProcureCosmos",
+    "tagline": "DIY cosmetics & drugstore staples",
+    "description": "Curated recipes for homemade cosmetic and drugstore products. With ingredient lists, online suppliers and a nearby store finder."
+  },
+  "Nav": {
+    "home": "Home",
+    "recipes": "Recipes",
+    "stores": "Nearby stores",
+    "safety": "Safety",
+    "about": "About"
+  },
+  "Footer": {
+    "disclaimer": "Not medical advice. You use homemade products at your own risk.",
+    "dataSource": "Map data © OpenStreetMap contributors"
+  },
+  "Home": {
+    "heroTitle": "Make it yourself.",
+    "heroSubtitle": "Hyaluronic nasal spray, face cream, deodorant: produce your daily-needs items for a fraction of retail.",
+    "ctaRecipes": "Browse recipes",
+    "ctaStores": "Find suppliers near me",
+    "featuredTitle": "Featured recipes",
+    "safetyTitle": "Please read first",
+    "safetyBody": "Some recipes contact mucous membranes, eyes, or open wounds. Read the safety notes and work cleanly."
+  },
+  "RecipeList": {
+    "title": "Recipes",
+    "subtitle": "Curated DIY instructions with ingredients and sourcing.",
+    "filterCategory": "Category",
+    "filterDifficulty": "Difficulty",
+    "all": "All",
+    "empty": "No recipes match."
+  },
+  "Recipe": {
+    "ingredients": "Ingredients",
+    "steps": "Instructions",
+    "equipment": "Equipment",
+    "storage": "Storage",
+    "yield": "Yields",
+    "prepTime": "Prep time",
+    "minutes": "min",
+    "shelfLife": "Shelf life",
+    "days": "days",
+    "sources": "Sources",
+    "openIngredient": "View ingredient",
+    "category": "Category",
+    "difficulty": "Difficulty"
+  },
+  "Difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "advanced": "Advanced"
+  },
+  "Category": {
+    "skincare": "Skincare",
+    "haircare": "Haircare",
+    "oralcare": "Oral care",
+    "nasalcare": "Nasal care",
+    "deodorant": "Deodorant",
+    "other": "Other"
+  },
+  "Safety": {
+    "level_info": "Note",
+    "level_caution": "Caution",
+    "level_critical": "Critical — read carefully",
+    "notMedicalAdvice": "Not medical advice. Consult a doctor or pharmacist when in doubt.",
+    "sterility": "Sterile work required",
+    "ph": "Target pH",
+    "tolerance": "Tolerance",
+    "allergens": "Allergens",
+    "contraindications": "Contraindications",
+    "warnings": "Warnings"
+  },
+  "Ingredient": {
+    "description": "Description",
+    "inci": "INCI",
+    "cas": "CAS no.",
+    "typicalUse": "Typical use concentration",
+    "hazards": "Hazards",
+    "suppliers": "Online suppliers",
+    "localAvailability": "Local availability",
+    "usedIn": "Used in",
+    "findLocal": "Find locally",
+    "openShop": "Open shop",
+    "lastChecked": "Checked",
+    "unitPrice": "Unit price",
+    "package": "Package",
+    "supplier": "Supplier",
+    "shipsTo": "Ships to",
+    "noSuppliers": "No online suppliers recorded yet."
+  },
+  "Availability": {
+    "likely": "likely available",
+    "sometimes": "sometimes available",
+    "unlikely": "rarely available",
+    "pharmacy": "Pharmacy",
+    "drugstore": "Drugstore",
+    "healthFood": "Health-food store"
+  },
+  "Staleness": {
+    "fresh": "fresh",
+    "ageing": "≈ {days} days old",
+    "stale": "stale ({days} days)",
+    "warningOld": "Price older than 90 days — verify with the supplier."
+  },
+  "Stores": {
+    "title": "Nearby suppliers",
+    "subtitle": "Pharmacies, drugstores and health-food shops around you. Data: OpenStreetMap.",
+    "askLocation": "Share your location to find stores nearby.",
+    "denied": "Location unavailable. Try a manual search or pick an online shop.",
+    "loading": "Searching …",
+    "noResults": "No results in the current radius.",
+    "radiusLabel": "Radius",
+    "filterPharmacy": "Pharmacies",
+    "filterDrugstore": "Drugstores",
+    "filterHealthFood": "Health food",
+    "openInOsm": "Open in OpenStreetMap",
+    "distance": "Distance",
+    "meters": "m",
+    "kilometers": "km",
+    "error": "Stores could not be loaded. Please retry later.",
+    "focusHint": "Tip: not every store carries every ingredient — call ahead if unsure."
+  },
+  "About": {
+    "title": "About ProcureCosmos",
+    "intro": "ProcureCosmos helps you make everyday cosmetics and drugstore items yourself — with curated recipes, sourcing links, and a map tool for local suppliers.",
+    "dataTitle": "Data",
+    "dataBody": "Recipes and ingredients are versioned as JSON in the repository. Map data comes from OpenStreetMap.",
+    "contributingTitle": "Contributing",
+    "contributingBody": "Pull requests welcome. New recipes need a source citation and safety notes."
+  }
+}

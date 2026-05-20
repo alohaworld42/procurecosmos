@@ -1,0 +1,52 @@
+{
+  "slug": "konservierer-euxyl-pe-9010",
+  "version": 1,
+  "name": {
+    "de": "Euxyl PE 9010 (Konservierer)",
+    "en": "Euxyl PE 9010 (preservative)"
+  },
+  "inci": "Phenoxyethanol, Ethylhexylglycerin",
+  "description": {
+    "de": "Breitspektrum-Konservierer für wässrige Kosmetik. Einsatz typischerweise 0,5–1,0 %. Auch für Schleimhaut-Anwendungen in entsprechender Reinheit etabliert; Hersteller-Datenblatt prüfen.",
+    "en": "Broad-spectrum preservative for water-based cosmetics. Typically used at 0.5–1.0 %. Established for mucosal use in appropriate purity grade — check the manufacturer's data sheet."
+  },
+  "typicalUsePct": { "min": 0.5, "max": 1.0 },
+  "hazards": [
+    {
+      "de": "Hautreizend bei direktem Kontakt mit dem Konzentrat. Handschuhe tragen.",
+      "en": "Skin-irritating in concentrated form. Wear gloves."
+    }
+  ],
+  "localAvailability": {
+    "pharmacy": "unlikely",
+    "drugstore": "unlikely",
+    "healthFood": "unlikely",
+    "note": {
+      "de": "Konservierer sind fast nur über DIY-Kosmetik-Versender erhältlich.",
+      "en": "Preservatives are almost exclusively available from DIY-cosmetics online shops."
+    }
+  },
+  "suppliers": [
+    {
+      "supplierKey": "dragonspice",
+      "productName": "Euxyl PE 9010 30 ml",
+      "url": "https://www.dragonspice.de/de/euxyl-pe-9010.html",
+      "price": 4.9,
+      "packageSize": { "amount": 30, "unit": "ml" },
+      "unitPrice": { "value": 0.16, "unit": "EUR/ml" },
+      "lastChecked": "2026-04-15",
+      "shipsTo": ["DE", "AT", "EU"]
+    },
+    {
+      "supplierKey": "behawe",
+      "productName": "Euxyl PE 9010 100 ml",
+      "url": "https://www.behawe.com/de/konservierer/euxyl-pe-9010",
+      "price": 11.9,
+      "packageSize": { "amount": 100, "unit": "ml" },
+      "unitPrice": { "value": 0.12, "unit": "EUR/ml" },
+      "lastChecked": "2026-03-22",
+      "shipsTo": ["DE", "AT", "EU"]
+    }
+  ],
+  "updatedAt": "2026-04-15"
+}
